@@ -1,0 +1,9 @@
+# Derlenmiş dosyalar ve IDE çıktıları
+*.exe
+*.o
+*.out
+*.cbp
+*.layout
+*.depend
+bin/
+obj/
